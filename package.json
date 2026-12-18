@@ -17,8 +17,6 @@
     "install-claude-code.bat",
     "install-claude-code.sh",
     "README.md",
-    "SETUP.md",
-    "TECHNICAL.md",
     "LICENSE"
   ],
   "scripts": {
